@@ -1,0 +1,12 @@
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\bin\Debug\net9.0\ConsoleImageLibrary.deps.json
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\bin\Debug\net9.0\ConsoleImageLibrary.dll
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\bin\Debug\net9.0\ConsoleImageLibrary.pdb
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.csproj.AssemblyReference.cache
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.AssemblyInfoInputs.cache
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.AssemblyInfo.cs
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.dll
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\refint\ConsoleImageLibrary.dll
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ConsoleImageLibrary.pdb
+C:\Users\User\Documents\Programmation\CSharp\ObjectOrientedProgramming\TheFountainOfObjects\ConsoleImageLibrary\obj\Debug\net9.0\ref\ConsoleImageLibrary.dll

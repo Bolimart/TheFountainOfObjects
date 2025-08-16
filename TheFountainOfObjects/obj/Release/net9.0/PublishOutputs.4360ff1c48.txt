@@ -1,0 +1,12 @@
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\TheFountainOfObjects.exe
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\sprites\CharSprites.png
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\sprites\DialogBox.png
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\sprites\HelpScroll.png
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\sprites\TileFountainOfObjects.png
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\TheFountainOfObjects.dll
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\TheFountainOfObjects.deps.json
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\TheFountainOfObjects.runtimeconfig.json
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\TheFountainOfObjects.pdb
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\SixLabors.ImageSharp.dll
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\ConsoleImageLibrary.dll
+C:\Users\User\Documents\Programmation\CSharp\RiderProjects\Builds\TheFountainOfObjects\ConsoleImageLibrary.pdb
